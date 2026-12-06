@@ -1,0 +1,17 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+streamlit
+plotly
+jupyter
+notebook
+joblib
+torch
+streamlit
+plotly
+pandas
+numpy
+scikit-learn
+joblib

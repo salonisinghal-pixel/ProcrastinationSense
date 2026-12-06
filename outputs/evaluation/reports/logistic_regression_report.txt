@@ -1,0 +1,23 @@
+MODEL: Logistic Regression
+
+              precision    recall  f1-score   support
+
+      TIMELY       0.79      0.51      0.62     24442
+        LATE       0.35      0.66      0.46     10000
+
+    accuracy                           0.55     34442
+   macro avg       0.57      0.58      0.54     34442
+weighted avg       0.66      0.55      0.57     34442
+
+
+METRICS
+{
+    "Model": "Logistic Regression",
+    "Accuracy": 0.5523488763718716,
+    "Balanced Accuracy": 0.5845958391293675,
+    "Precision Late": 0.3547297297297297,
+    "Recall Late": 0.6615,
+    "F1 Late": 0.4618123429209718,
+    "ROC AUC": 0.6123322129940267,
+    "PR AUC": 0.3707254225805613
+}

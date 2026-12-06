@@ -1,0 +1,61 @@
+
+============================================================
+VALIDATING FEATURE DATASET
+============================================================
+[FOUND] C:\Users\Sunil\Desktop\ProcrastinationSense\outputs\features\student_assessment_features.csv
+All required columns are available.
+
+============================================================
+LOADING FEATURE DATASET
+============================================================
+Total records loaded: 304,597
+Total columns loaded: 36
+
+PREPARING TARGET COLUMNS
+Target columns prepared successfully.
+
+============================================================
+GENERATING BEHAVIOURAL LABELS
+============================================================
+Behavioural labels generated.
+
+============================================================
+BEHAVIOURAL LABEL DISTRIBUTION
+============================================================
+TIMELY: 121,729 (39.96%)
+LATE: 49,318 (16.19%)
+NO_SUBMISSION: 133,550 (43.84%)
+UNKNOWN: 0 (0.00%)
+
+BINARY CLASSIFICATION DISTRIBUTION
+TIMELY: 121,729 (71.17%)
+LATE: 49,318 (28.83%)
+
+Binary eligible records: 171,047
+Excluded records: 133,550
+
+============================================================
+SUBMISSION DATA AUDIT
+============================================================
+Total student-assessment pairs: 304,597
+Submission records matched: 171,047
+No submission records: 133,550
+Matched submissions without dates: 0
+Records with score available: 170,874
+Records with missing score: 133,723
+Submission records with missing scores: 173
+
+============================================================
+VALIDATING GENERATED LABELS
+============================================================
+Allowed labels validation: PASSED
+Binary target validation: PASSED
+Submission date validation: PASSED
+Duplicate record validation: PASSED
+Label generation validation: PASSED
+
+============================================================
+SAVING GENERATED DATASETS
+============================================================
+Label dataset saved: C:\Users\Sunil\Desktop\ProcrastinationSense\outputs\labels\student_assessment_labels.csv
+Labeled feature dataset saved: C:\Users\Sunil\Desktop\ProcrastinationSense\outputs\labels\student_assessment_labeled_dataset.csv

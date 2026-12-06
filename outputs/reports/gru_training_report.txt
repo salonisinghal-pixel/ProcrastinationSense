@@ -1,0 +1,126 @@
+Random seed: 42
+Device: CPU
+
+============================================================
+LOADING SEQUENCE DATA
+============================================================
+[FOUND] student_sequences.npz
+[FOUND] sequence_metadata.csv
+[FOUND] ml_split_indices.npz
+X shape: (171047, 30, 1)
+y shape: (171047,)
+Metadata records: 171,047
+Dataset validation: PASSED
+
+============================================================
+CREATING STUDENT-BASED VALIDATION SPLIT
+============================================================
+Training records: 115,725
+Validation records: 20,880
+Testing records: 34,442
+Student leakage validation: PASSED
+
+============================================================
+SCALING SEQUENCE DATA
+============================================================
+Scaler fitted on training data only.
+Training shape: (115725, 30, 1)
+Validation shape: (20880, 30, 1)
+Testing shape: (34442, 30, 1)
+Scaler saved: C:\Users\Sunil\Desktop\ProcrastinationSense\models\deep_learning\gru_scaler.joblib
+Training batches: 227
+Validation batches: 41
+
+============================================================
+INITIALIZING GRU MODEL
+============================================================
+GRUClassifier(
+  (gru): GRU(1, 32, batch_first=True)
+  (dropout): Dropout(p=0.2, inplace=False)
+  (classifier): Linear(in_features=32, out_features=1, bias=True)
+)
+Trainable parameters: 3,393
+
+============================================================
+STARTING GRU TRAINING
+============================================================
+Timely samples: 82,537
+Late samples: 33,188
+Positive class weight: 2.4870
+Epoch 01/30 | Train Loss: 0.9649 | Val Loss: 0.9633 | Val PR-AUC: 0.3660
+Best GRU checkpoint saved.
+Epoch 02/30 | Train Loss: 0.9413 | Val Loss: 0.9328 | Val PR-AUC: 0.3827
+Best GRU checkpoint saved.
+Epoch 03/30 | Train Loss: 0.9297 | Val Loss: 0.9302 | Val PR-AUC: 0.3877
+Best GRU checkpoint saved.
+Epoch 04/30 | Train Loss: 0.9281 | Val Loss: 0.9290 | Val PR-AUC: 0.3895
+Best GRU checkpoint saved.
+Epoch 05/30 | Train Loss: 0.9275 | Val Loss: 0.9284 | Val PR-AUC: 0.3921
+Best GRU checkpoint saved.
+Epoch 06/30 | Train Loss: 0.9271 | Val Loss: 0.9283 | Val PR-AUC: 0.4015
+Best GRU checkpoint saved.
+Epoch 07/30 | Train Loss: 0.9246 | Val Loss: 0.9185 | Val PR-AUC: 0.4324
+Best GRU checkpoint saved.
+Epoch 08/30 | Train Loss: 0.9205 | Val Loss: 0.9178 | Val PR-AUC: 0.4375
+Best GRU checkpoint saved.
+Epoch 09/30 | Train Loss: 0.9171 | Val Loss: 0.9150 | Val PR-AUC: 0.4433
+Best GRU checkpoint saved.
+Epoch 10/30 | Train Loss: 0.9166 | Val Loss: 0.9294 | Val PR-AUC: 0.4427
+Epoch 11/30 | Train Loss: 0.9157 | Val Loss: 0.9174 | Val PR-AUC: 0.4428
+Epoch 12/30 | Train Loss: 0.9151 | Val Loss: 0.9120 | Val PR-AUC: 0.4442
+Best GRU checkpoint saved.
+Epoch 13/30 | Train Loss: 0.9156 | Val Loss: 0.9120 | Val PR-AUC: 0.4442
+Epoch 14/30 | Train Loss: 0.9149 | Val Loss: 0.9133 | Val PR-AUC: 0.4436
+Epoch 15/30 | Train Loss: 0.9150 | Val Loss: 0.9219 | Val PR-AUC: 0.4407
+Epoch 16/30 | Train Loss: 0.9148 | Val Loss: 0.9149 | Val PR-AUC: 0.4433
+Epoch 17/30 | Train Loss: 0.9138 | Val Loss: 0.9128 | Val PR-AUC: 0.4435
+Early stopping triggered.
+Best epoch: 12
+Best validation PR-AUC: 0.4442
+
+============================================================
+FINAL GRU TEST EVALUATION
+============================================================
+Accuracy: 0.5772
+Balanced Accuracy: 0.6246
+Precision Late: 0.3819
+Recall Late: 0.7377
+F1 Late: 0.5033
+ROC AUC: 0.6648
+PR AUC: 0.4199
+
+CONFUSION MATRIX
+[[12504 11938]
+ [ 2623  7377]]
+
+CLASSIFICATION REPORT
+              precision    recall  f1-score   support
+
+      TIMELY       0.83      0.51      0.63     24442
+        LATE       0.38      0.74      0.50     10000
+
+    accuracy                           0.58     34442
+   macro avg       0.60      0.62      0.57     34442
+weighted avg       0.70      0.58      0.59     34442
+
+
+============================================================
+SAVING GRU RESULTS
+============================================================
+
+UPDATED MODEL COMPARISON
+              Model  Accuracy  Balanced Accuracy  Precision Late  Recall Late  F1 Late  ROC AUC   PR AUC
+                GRU  0.577231           0.624639        0.381931       0.7377 0.503292 0.664837 0.419887
+      Random Forest  0.584258           0.616413        0.381222       0.6931 0.491892 0.659248 0.416911
+               LSTM  0.593432           0.620957        0.387144       0.6866 0.495114 0.661714 0.416470
+Logistic Regression  0.552349           0.584596        0.354730       0.6615 0.461812 0.612332 0.370725
+Predictions saved: C:\Users\Sunil\Desktop\ProcrastinationSense\outputs\predictions\gru_predictions.csv
+Metrics saved: C:\Users\Sunil\Desktop\ProcrastinationSense\outputs\reports\gru_metrics.json
+
+============================================================
+GRU TRAINING SUMMARY
+============================================================
+Best epoch: 12
+Best validation PR-AUC: 0.4442
+Final test PR-AUC: 0.4199
+Model saved: C:\Users\Sunil\Desktop\ProcrastinationSense\models\deep_learning\gru_best.pt

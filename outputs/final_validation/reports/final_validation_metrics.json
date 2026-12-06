@@ -1,0 +1,33 @@
+{
+    "project": "ProcrastinationSense",
+    "phase": 12,
+    "evaluation_type": "Post-hoc test evaluation",
+    "evaluation_date": "2026-11-22T17:12:28.839774",
+    "selected_model": "GRU",
+    "selected_threshold": 0.4772321879863739,
+    "selection_metric": "Validation F1 Late",
+    "validation_metrics": {
+        "Model": "GRU",
+        "Threshold": 0.4772321879863739,
+        "Accuracy": 0.5714080459770114,
+        "Balanced Accuracy": 0.6357246661321094,
+        "Precision Late": 0.3874470973408928,
+        "Recall Late": 0.7915171288743883,
+        "F1 Late": 0.520238031415858,
+        "ROC AUC": 0.6847447286200128,
+        "PR AUC": 0.4442272858671333
+    },
+    "post_hoc_test_metrics": {
+        "Model": "GRU",
+        "Threshold": 0.4772321879863739,
+        "Total Samples": 34442,
+        "Accuracy": 0.5578363625805702,
+        "Balanced Accuracy": 0.6229097496113247,
+        "Precision Late": 0.37424847289692653,
+        "Recall Late": 0.7781,
+        "F1 Late": 0.505407424247345,
+        "ROC AUC": 0.6648368893707552,
+        "PR AUC": 0.4198872534162547
+    },
+    "methodology": "Thresholds optimized using validation data only. Test results are post-hoc because the test set was evaluated in earlier project phases."
+}

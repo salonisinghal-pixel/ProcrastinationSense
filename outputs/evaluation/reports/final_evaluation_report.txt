@@ -1,0 +1,27 @@
+PROCRASTINATIONSENSE
+PHASE 10: COMPARATIVE MODEL EVALUATION
+=================================================================
+
+Models evaluated: 5
+Common evaluation records: 34,442
+
+MODEL PERFORMANCE COMPARISON
+=================================================================
+              Model  Accuracy  Balanced Accuracy  Precision Late  Recall Late  F1 Late  ROC AUC   PR AUC
+                GRU  0.577231           0.624639        0.381931       0.7377 0.503292 0.664837 0.419887
+      Random Forest  0.584258           0.616413        0.381222       0.6931 0.491892 0.659248 0.416911
+               LSTM  0.593432           0.620957        0.387144       0.6866 0.495114 0.661714 0.416470
+        Transformer  0.561262           0.621365        0.374761       0.7647 0.503009 0.663121 0.416119
+Logistic Regression  0.552349           0.584596        0.354730       0.6615 0.461812 0.612332 0.370725
+
+PROVISIONAL BEST MODEL
+=================================================================
+Model: GRU
+PR AUC: 0.4199
+F1 Late: 0.5033
+Recall Late: 0.7377
+
+IMPORTANT METHODOLOGICAL LIMITATION
+This evaluation concerns timely versus late submission among records with observed submissions. It does not establish predictive performance for non-submission cases.
+
+Model selection is provisional and should be followed by validation and threshold analysis.

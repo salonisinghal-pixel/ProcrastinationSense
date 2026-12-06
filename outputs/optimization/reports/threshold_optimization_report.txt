@@ -1,0 +1,26 @@
+PROCRASTINATIONSENSE
+PHASE 11: THRESHOLD OPTIMIZATION
+=================================================================
+
+Minimum required late recall: 0.65
+
+OPTIMIZED THRESHOLDS
+GRU: 0.477232
+Transformer: 0.499808
+
+VALIDATION COMPARISON
+      Model  Threshold  Accuracy  Balanced Accuracy  Precision Late  Recall Late  F1 Late  ROC AUC   PR AUC
+        GRU   0.477232  0.571408           0.635725        0.387447     0.791517 0.520238 0.684745 0.444227
+Transformer   0.499808  0.573180           0.633594        0.387314     0.779935 0.517592 0.682039 0.442437
+
+POST-HOC TEST COMPARISON
+      Model  Threshold  Accuracy  Balanced Accuracy  Precision Late  Recall Late  F1 Late  ROC AUC   PR AUC
+        GRU   0.477232  0.557836           0.622910        0.374248       0.7781 0.505407 0.664837 0.419887
+Transformer   0.499808  0.561146           0.621431        0.374749       0.7652 0.503107 0.663121 0.416119
+
+SELECTED MODEL
+Model: GRU
+Threshold: 0.477232
+
+IMPORTANT METHODOLOGY NOTE
+Threshold optimization used validation data only. Test metrics are post-hoc results because the test set was previously evaluated during earlier phases. A new untouched student-level holdout would be required for an independent final performance estimate.

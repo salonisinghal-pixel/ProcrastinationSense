@@ -1,0 +1,23 @@
+MODEL: Transformer
+
+              precision    recall  f1-score   support
+
+      TIMELY       0.83      0.48      0.61     24442
+        LATE       0.37      0.76      0.50     10000
+
+    accuracy                           0.56     34442
+   macro avg       0.60      0.62      0.56     34442
+weighted avg       0.70      0.56      0.58     34442
+
+
+METRICS
+{
+    "Model": "Transformer",
+    "Accuracy": 0.5612624121711863,
+    "Balanced Accuracy": 0.6213648105719662,
+    "Precision Late": 0.37476108796863516,
+    "Recall Late": 0.7647,
+    "F1 Late": 0.5030093734583128,
+    "ROC AUC": 0.6631211152933476,
+    "PR AUC": 0.4161188169462877
+}

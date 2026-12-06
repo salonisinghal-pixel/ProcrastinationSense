@@ -1,0 +1,121 @@
+
+============================================================
+LOADING SEQUENCE DATASETS
+============================================================
+X shape: (171047, 30, 1)
+y shape: (171047,)
+Metadata shape: (171047, 20)
+Dataset validation: PASSED
+
+============================================================
+PREPARING MACHINE LEARNING FEATURES
+============================================================
+ML feature shape: (171047, 30)
+Target shape: (171047,)
+Timely samples: 121,729
+Late samples: 49,318
+
+============================================================
+CREATING STUDENT-BASED TRAIN TEST SPLIT
+============================================================
+Training records: 136,605
+Testing records: 34,442
+Training students: 18,695
+Testing students: 4,674
+Overlapping students: 0
+Student leakage validation: PASSED
+
+============================================================
+INITIALIZING MACHINE LEARNING MODELS
+============================================================
+[READY] Logistic Regression
+[READY] Random Forest
+
+============================================================
+STARTING MODEL TRAINING
+============================================================
+
+------------------------------------------------------------
+TRAINING MODEL: Logistic Regression
+------------------------------------------------------------
+Logistic Regression training completed.
+
+============================================================
+EVALUATING: Logistic Regression
+============================================================
+
+MODEL METRICS
+Accuracy: 0.5523
+Balanced Accuracy: 0.5846
+Precision Late: 0.3547
+Recall Late: 0.6615
+F1 Late: 0.4618
+ROC AUC: 0.6123
+PR AUC: 0.3707
+
+CONFUSION MATRIX
+[[12409 12033]
+ [ 3385  6615]]
+
+CLASSIFICATION REPORT
+              precision    recall  f1-score   support
+
+      TIMELY       0.79      0.51      0.62     24442
+        LATE       0.35      0.66      0.46     10000
+
+    accuracy                           0.55     34442
+   macro avg       0.57      0.58      0.54     34442
+weighted avg       0.66      0.55      0.57     34442
+
+Model saved: C:\Users\Sunil\Desktop\ProcrastinationSense\models\traditional_ml\logistic_regression.joblib
+
+------------------------------------------------------------
+TRAINING MODEL: Random Forest
+------------------------------------------------------------
+Random Forest training completed.
+
+============================================================
+EVALUATING: Random Forest
+============================================================
+
+MODEL METRICS
+Accuracy: 0.5843
+Balanced Accuracy: 0.6164
+Precision Late: 0.3812
+Recall Late: 0.6931
+F1 Late: 0.4919
+ROC AUC: 0.6592
+PR AUC: 0.4169
+
+CONFUSION MATRIX
+[[13192 11250]
+ [ 3069  6931]]
+
+CLASSIFICATION REPORT
+              precision    recall  f1-score   support
+
+      TIMELY       0.81      0.54      0.65     24442
+        LATE       0.38      0.69      0.49     10000
+
+    accuracy                           0.58     34442
+   macro avg       0.60      0.62      0.57     34442
+weighted avg       0.69      0.58      0.60     34442
+
+Model saved: C:\Users\Sunil\Desktop\ProcrastinationSense\models\traditional_ml\random_forest.joblib
+
+============================================================
+SAVING MODEL PREDICTIONS
+============================================================
+Saved: logistic_regression_predictions.csv
+Saved: random_forest_predictions.csv
+
+============================================================
+MODEL PERFORMANCE COMPARISON
+============================================================
+              Model  Accuracy  Balanced Accuracy  Precision Late  Recall Late  F1 Late  ROC AUC   PR AUC
+      Random Forest  0.584258           0.616413        0.381222       0.6931 0.491892 0.659248 0.416911
+Logistic Regression  0.552349           0.584596        0.354730       0.6615 0.461812 0.612332 0.370725
+
+BEST BASELINE MODEL
+Model: Random Forest
+PR AUC: 0.4169

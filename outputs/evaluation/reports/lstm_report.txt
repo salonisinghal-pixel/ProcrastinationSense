@@ -1,0 +1,23 @@
+MODEL: LSTM
+
+              precision    recall  f1-score   support
+
+      TIMELY       0.81      0.56      0.66     24442
+        LATE       0.39      0.69      0.50     10000
+
+    accuracy                           0.59     34442
+   macro avg       0.60      0.62      0.58     34442
+weighted avg       0.69      0.59      0.61     34442
+
+
+METRICS
+{
+    "Model": "LSTM",
+    "Accuracy": 0.5934324371407003,
+    "Balanced Accuracy": 0.620957311185664,
+    "Precision Late": 0.38714406540738655,
+    "Recall Late": 0.6866,
+    "F1 Late": 0.495114476293492,
+    "ROC AUC": 0.6617140986825956,
+    "PR AUC": 0.4164701215953548
+}

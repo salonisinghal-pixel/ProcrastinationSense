@@ -1,0 +1,56 @@
+
+VALIDATING PROCESSED DATASETS
+[FOUND] studentVle.csv
+[FOUND] assessments.csv
+[FOUND] studentInfo.csv
+[FOUND] studentAssessment.csv
+[FOUND] studentRegistration.csv
+
+LOADING ASSESSMENT INFORMATION
+Original assessments: 206
+Valid dated assessments: 195
+Excluded assessments without valid deadlines: 11
+Prediction horizon: 7 days
+
+LOADING STUDENT INFORMATION
+Student enrollment records: 32,593
+
+LOADING REGISTRATION INFORMATION
+Registration records: 32,593
+Course-presentation groups: 22
+
+PROCESSING STUDENT VLE DATA
+Chunk size: 250,000
+
+Total VLE records processed: 10,655,280
+Total chunks processed: 43
+Unique activity pairs: 271,795
+
+CREATING STUDENT ACTIVITY FEATURES
+Activity feature records: 271,795
+
+BUILDING STUDENT-ASSESSMENT BASE TABLE
+Enrolled student-assessment pairs: 304,597
+
+LOADING ASSESSMENT OUTCOMES
+Submission records: 173,912
+
+INTEGRATING FEATURES
+Integrated student-assessment records: 304,597
+
+VALIDATING FINAL FEATURE DATASET
+Duplicate student-assessment pairs: 0
+Students without recorded submissions: 133,550
+Students with no observed VLE activity: 32,802
+Missing assessment scores: 133,723
+Missing recent activity dates are preserved.
+Prediction cutoff validation: PASSED
+Total final records: 304,597
+
+SAVING FEATURE DATASET
+Saved: C:\Users\Sunil\Desktop\ProcrastinationSense\outputs\features\student_assessment_features.csv
+Total columns: 36
+
+============================================================
+FEATURE ENGINEERING REPORT
+============================================================

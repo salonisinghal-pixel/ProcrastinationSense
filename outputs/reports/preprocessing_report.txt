@@ -1,0 +1,100 @@
+
+Checking original OULAD files...
+[FOUND] assessments.csv
+[FOUND] courses.csv
+[FOUND] studentAssessment.csv
+[FOUND] studentInfo.csv
+[FOUND] studentRegistration.csv
+[FOUND] studentVle.csv
+[FOUND] vle.csv
+
+All seven original datasets found.
+
+=======================================================
+PROCESSING: assessments
+=======================================================
+
+Dataset: assessments
+Rows: 206
+Columns: 6
+Duplicate rows: 0
+Total missing values: 11
+  date: 11 missing
+Saved cleaned dataset: C:\Users\Sunil\Desktop\ProcrastinationSense\dataset\processed\assessments.csv
+
+=======================================================
+PROCESSING: courses
+=======================================================
+
+Dataset: courses
+Rows: 22
+Columns: 3
+Duplicate rows: 0
+Total missing values: 0
+Saved cleaned dataset: C:\Users\Sunil\Desktop\ProcrastinationSense\dataset\processed\courses.csv
+
+=======================================================
+PROCESSING: studentAssessment
+=======================================================
+
+Dataset: studentAssessment
+Rows: 173,912
+Columns: 5
+Duplicate rows: 0
+Total missing values: 173
+  score: 173 missing
+Saved cleaned dataset: C:\Users\Sunil\Desktop\ProcrastinationSense\dataset\processed\studentAssessment.csv
+
+=======================================================
+PROCESSING: studentInfo
+=======================================================
+
+Dataset: studentInfo
+Rows: 32,593
+Columns: 12
+Duplicate rows: 0
+Total missing values: 1,111
+  imd_band: 1,111 missing
+Saved cleaned dataset: C:\Users\Sunil\Desktop\ProcrastinationSense\dataset\processed\studentInfo.csv
+
+=======================================================
+PROCESSING: studentRegistration
+=======================================================
+
+Dataset: studentRegistration
+Rows: 32,593
+Columns: 5
+Duplicate rows: 0
+Total missing values: 22,566
+  date_registration: 45 missing
+  date_unregistration: 22,521 missing
+Saved cleaned dataset: C:\Users\Sunil\Desktop\ProcrastinationSense\dataset\processed\studentRegistration.csv
+
+=======================================================
+PROCESSING: vle
+=======================================================
+
+Dataset: vle
+Rows: 6,364
+Columns: 6
+Duplicate rows: 0
+Total missing values: 10,486
+  week_from: 5,243 missing
+  week_to: 5,243 missing
+Saved cleaned dataset: C:\Users\Sunil\Desktop\ProcrastinationSense\dataset\processed\vle.csv
+
+=======================================================
+PROCESSING LARGE STUDENT VLE DATASET
+=======================================================
+
+Total processed rows: 10,655,280
+
+StudentVle missing values:
+code_module: 0
+code_presentation: 0
+id_student: 0
+id_site: 0
+date: 0
+sum_click: 0
+
+Saved cleaned dataset: C:\Users\Sunil\Desktop\ProcrastinationSense\dataset\processed\studentVle.csv

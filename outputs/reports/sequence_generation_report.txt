@@ -1,0 +1,76 @@
+
+============================================================
+VALIDATING INPUT FILES
+============================================================
+[FOUND] C:\Users\Sunil\Desktop\ProcrastinationSense\dataset\processed\studentVle.csv
+[FOUND] C:\Users\Sunil\Desktop\ProcrastinationSense\outputs\labels\student_assessment_labels.csv
+Input validation successful.
+
+============================================================
+INITIALIZING SQLITE DATABASE
+============================================================
+Database ready: C:\Users\Sunil\Desktop\ProcrastinationSense\outputs\sequences\daily_vle_activity.sqlite
+
+============================================================
+PROCESSING RAW STUDENT VLE DATA
+============================================================
+
+VLE AGGREGATION COMPLETED
+Total raw rows: 10,655,280
+Total chunks: 43
+Daily records processed: 1,808,174
+Unique daily database records: 1,808,119
+
+============================================================
+LOADING ELIGIBLE STUDENT-ASSESSMENT LABELS
+============================================================
+Original label records: 304,597
+Eligible binary records: 171,047
+Timely records: 121,729
+Late records: 49,318
+
+============================================================
+GENERATING TEMPORAL SEQUENCES
+============================================================
+
+SEQUENCE GENERATION COMPLETED
+Student-course groups processed: 25,842
+Sequences generated: 171,047
+Sequence length: 30
+Prediction horizon: 7 days
+Sequence shape: (171047, 30, 1)
+Sequences with activity: 163,648
+Sequences without activity: 7,399
+
+============================================================
+VALIDATING TEMPORAL SEQUENCES
+============================================================
+Sequence shape validation: PASSED
+Target alignment validation: PASSED
+NaN and infinity validation: PASSED
+Target range validation: PASSED
+Activity count validation: PASSED
+Temporal window validation: PASSED
+
+============================================================
+SAVING SEQUENCE DATASET
+============================================================
+Sequence file saved: C:\Users\Sunil\Desktop\ProcrastinationSense\outputs\sequences\student_sequences.npz
+
+SAVING SEQUENCE METADATA
+Metadata saved: C:\Users\Sunil\Desktop\ProcrastinationSense\outputs\sequences\sequence_metadata.csv
+
+============================================================
+FINAL SEQUENCE GENERATION REPORT
+============================================================
+Unique daily VLE records: 1,808,119
+Total sequences: 171,047
+Sequence length: 30
+Sequence dimensions: (171047, 30, 1)
+Total timely sequences: 121,729
+Total late sequences: 49,318
+Sequences with no activity: 7,399
+Sequences with activity: 163,648
+Total metadata records: 171,047
+Output file: C:\Users\Sunil\Desktop\ProcrastinationSense\outputs\sequences\student_sequences.npz
+Metadata file: C:\Users\Sunil\Desktop\ProcrastinationSense\outputs\sequences\sequence_metadata.csv

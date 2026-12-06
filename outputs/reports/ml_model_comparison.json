@@ -1,0 +1,22 @@
+[
+    {
+        "Model": "Logistic Regression",
+        "Accuracy": 0.5523488763718716,
+        "Balanced Accuracy": 0.5845958391293675,
+        "Precision Late": 0.3547297297297297,
+        "Recall Late": 0.6615,
+        "F1 Late": 0.4618123429209718,
+        "ROC AUC": 0.6123322129940267,
+        "PR AUC": 0.3707254225805613
+    },
+    {
+        "Model": "Random Forest",
+        "Accuracy": 0.5842575924743046,
+        "Balanced Accuracy": 0.6164133499713609,
+        "Precision Late": 0.38122215499697487,
+        "Recall Late": 0.6931,
+        "F1 Late": 0.49189170008161526,
+        "ROC AUC": 0.6592484473447344,
+        "PR AUC": 0.4169114560548627
+    }
+]

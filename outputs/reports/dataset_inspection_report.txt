@@ -1,0 +1,205 @@
+
+DATASET: assessments
+--------------------------------------------------
+Rows: 206
+Columns: 6
+Duplicate rows: 0
+
+Column Names:
+  - code_module (str)
+  - code_presentation (str)
+  - id_assessment (int64)
+  - assessment_type (str)
+  - date (str)
+  - weight (float64)
+
+Missing Values:
+  code_module: 0
+  code_presentation: 0
+  id_assessment: 0
+  assessment_type: 0
+  date: 0
+  weight: 0
+
+First Five Records:
+code_module code_presentation  id_assessment assessment_type date  weight
+        AAA             2013J           1752             TMA   19    10.0
+        AAA             2013J           1753             TMA   54    20.0
+        AAA             2013J           1754             TMA  117    20.0
+        AAA             2013J           1755             TMA  166    20.0
+        AAA             2013J           1756             TMA  215    30.0
+
+DATASET: courses
+--------------------------------------------------
+Rows: 22
+Columns: 3
+Duplicate rows: 0
+
+Column Names:
+  - code_module (str)
+  - code_presentation (str)
+  - module_presentation_length (int64)
+
+Missing Values:
+  code_module: 0
+  code_presentation: 0
+  module_presentation_length: 0
+
+First Five Records:
+code_module code_presentation  module_presentation_length
+        AAA             2013J                         268
+        AAA             2014J                         269
+        BBB             2013J                         268
+        BBB             2014J                         262
+        BBB             2013B                         240
+
+DATASET: studentAssessment
+--------------------------------------------------
+Rows: 173912
+Columns: 5
+Duplicate rows: 0
+
+Column Names:
+  - id_assessment (int64)
+  - id_student (int64)
+  - date_submitted (int64)
+  - is_banked (int64)
+  - score (str)
+
+Missing Values:
+  id_assessment: 0
+  id_student: 0
+  date_submitted: 0
+  is_banked: 0
+  score: 0
+
+First Five Records:
+ id_assessment  id_student  date_submitted  is_banked score
+          1752       11391              18          0    78
+          1752       28400              22          0    70
+          1752       31604              17          0    72
+          1752       32885              26          0    69
+          1752       38053              19          0    79
+
+DATASET: studentInfo
+--------------------------------------------------
+Rows: 32593
+Columns: 12
+Duplicate rows: 0
+
+Column Names:
+  - code_module (str)
+  - code_presentation (str)
+  - id_student (int64)
+  - gender (str)
+  - region (str)
+  - highest_education (str)
+  - imd_band (str)
+  - age_band (str)
+  - num_of_prev_attempts (int64)
+  - studied_credits (int64)
+  - disability (str)
+  - final_result (str)
+
+Missing Values:
+  code_module: 0
+  code_presentation: 0
+  id_student: 0
+  gender: 0
+  region: 0
+  highest_education: 0
+  imd_band: 0
+  age_band: 0
+  num_of_prev_attempts: 0
+  studied_credits: 0
+  disability: 0
+  final_result: 0
+
+First Five Records:
+code_module code_presentation  id_student gender               region     highest_education imd_band age_band  num_of_prev_attempts  studied_credits disability final_result
+        AAA             2013J       11391      M  East Anglian Region      HE Qualification  90-100%     55<=                     0              240          N         Pass
+        AAA             2013J       28400      F             Scotland      HE Qualification   20-30%    35-55                     0               60          N         Pass
+        AAA             2013J       30268      F North Western Region A Level or Equivalent   30-40%    35-55                     0               60          Y    Withdrawn
+        AAA             2013J       31604      F    South East Region A Level or Equivalent   50-60%    35-55                     0               60          N         Pass
+        AAA             2013J       32885      F West Midlands Region    Lower Than A Level   50-60%     0-35                     0               60          N         Pass
+
+DATASET: studentRegistration
+--------------------------------------------------
+Rows: 32593
+Columns: 5
+Duplicate rows: 0
+
+Column Names:
+  - code_module (str)
+  - code_presentation (str)
+  - id_student (int64)
+  - date_registration (str)
+  - date_unregistration (str)
+
+Missing Values:
+  code_module: 0
+  code_presentation: 0
+  id_student: 0
+  date_registration: 0
+  date_unregistration: 0
+
+First Five Records:
+code_module code_presentation  id_student date_registration date_unregistration
+        AAA             2013J       11391              -159                   ?
+        AAA             2013J       28400               -53                   ?
+        AAA             2013J       30268               -92                  12
+        AAA             2013J       31604               -52                   ?
+        AAA             2013J       32885              -176                   ?
+
+DATASET: vle
+--------------------------------------------------
+Rows: 6364
+Columns: 6
+Duplicate rows: 0
+
+Column Names:
+  - id_site (int64)
+  - code_module (str)
+  - code_presentation (str)
+  - activity_type (str)
+  - week_from (str)
+  - week_to (str)
+
+Missing Values:
+  id_site: 0
+  code_module: 0
+  code_presentation: 0
+  activity_type: 0
+  week_from: 0
+  week_to: 0
+
+First Five Records:
+ id_site code_module code_presentation activity_type week_from week_to
+  546943         AAA             2013J      resource         ?       ?
+  546712         AAA             2013J     oucontent         ?       ?
+  546998         AAA             2013J      resource         ?       ?
+  546888         AAA             2013J           url         ?       ?
+  547035         AAA             2013J      resource         ?       ?
+
+DATASET: studentVle
+--------------------------------------------------
+Total rows: 10,655,280
+Total columns: 6
+
+Column Names:
+  - code_module
+  - code_presentation
+  - id_student
+  - id_site
+  - date
+  - sum_click
+
+Missing Values:
+  code_module: 0
+  code_presentation: 0
+  id_student: 0
+  id_site: 0
+  date: 0
+  sum_click: 0
+
+Note: Duplicate detection is not performed for this large dataset in this initial scan.

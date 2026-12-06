@@ -1,0 +1,125 @@
+
+============================================================
+LOADING SEQUENCE DATA
+============================================================
+[FOUND] student_sequences.npz
+[FOUND] sequence_metadata.csv
+[FOUND] ml_split_indices.npz
+X shape: (171047, 30, 1)
+y shape: (171047,)
+Metadata records: 171,047
+Dataset validation: PASSED
+
+============================================================
+CREATING STUDENT-BASED VALIDATION SPLIT
+============================================================
+Training records: 115,725
+Validation records: 20,880
+Testing records: 34,442
+Training students: 15,890
+Validation students: 2,805
+Testing students: 4,674
+Student leakage validation: PASSED
+
+============================================================
+SCALING SEQUENCE DATA
+============================================================
+Training-only scaling completed.
+Training shape: (115725, 30, 1)
+Validation shape: (20880, 30, 1)
+Testing shape: (34442, 30, 1)
+Scaler saved: C:\Users\Sunil\Desktop\ProcrastinationSense\models\deep_learning\lstm_scaler.joblib
+
+============================================================
+CREATING PYTORCH DATA LOADERS
+============================================================
+Training batches: 227
+Validation batches: 41
+
+============================================================
+INITIALIZING LSTM MODEL
+============================================================
+LSTMClassifier(
+  (lstm): LSTM(1, 32, batch_first=True)
+  (dropout): Dropout(p=0.2, inplace=False)
+  (classifier): Linear(in_features=32, out_features=1, bias=True)
+)
+Trainable parameters: 4,513
+
+============================================================
+STARTING LSTM TRAINING
+============================================================
+Positive training records: 33,188
+Negative training records: 82,537
+Positive class weight: 2.4870
+Epoch 01/30 | Train Loss: 0.9681 | Val Loss: 0.9685 | Val PR-AUC: 0.3599
+Best model checkpoint saved.
+Epoch 02/30 | Train Loss: 0.9583 | Val Loss: 0.9638 | Val PR-AUC: 0.3793
+Best model checkpoint saved.
+Epoch 03/30 | Train Loss: 0.9426 | Val Loss: 0.9315 | Val PR-AUC: 0.4376
+Best model checkpoint saved.
+Epoch 04/30 | Train Loss: 0.9256 | Val Loss: 0.9218 | Val PR-AUC: 0.4395
+Best model checkpoint saved.
+Epoch 05/30 | Train Loss: 0.9224 | Val Loss: 0.9223 | Val PR-AUC: 0.4411
+Best model checkpoint saved.
+Epoch 06/30 | Train Loss: 0.9212 | Val Loss: 0.9270 | Val PR-AUC: 0.4413
+Best model checkpoint saved.
+Epoch 07/30 | Train Loss: 0.9203 | Val Loss: 0.9200 | Val PR-AUC: 0.4404
+Epoch 08/30 | Train Loss: 0.9189 | Val Loss: 0.9173 | Val PR-AUC: 0.4423
+Best model checkpoint saved.
+Epoch 09/30 | Train Loss: 0.9187 | Val Loss: 0.9190 | Val PR-AUC: 0.4409
+Epoch 10/30 | Train Loss: 0.9181 | Val Loss: 0.9163 | Val PR-AUC: 0.4418
+Epoch 11/30 | Train Loss: 0.9175 | Val Loss: 0.9180 | Val PR-AUC: 0.4403
+Epoch 12/30 | Train Loss: 0.9175 | Val Loss: 0.9169 | Val PR-AUC: 0.4422
+Epoch 13/30 | Train Loss: 0.9171 | Val Loss: 0.9157 | Val PR-AUC: 0.4424
+Early stopping triggered.
+Best epoch: 8
+Best validation PR-AUC: 0.4423
+Training history saved: C:\Users\Sunil\Desktop\ProcrastinationSense\outputs\reports\lstm_training_history.csv
+
+============================================================
+FINAL LSTM TEST EVALUATION
+============================================================
+Accuracy: 0.5934
+Balanced Accuracy: 0.6210
+Precision Late: 0.3871
+Recall Late: 0.6866
+F1 Late: 0.4951
+ROC AUC: 0.6617
+PR AUC: 0.4165
+
+CONFUSION MATRIX
+[[13573 10869]
+ [ 3134  6866]]
+
+CLASSIFICATION REPORT
+              precision    recall  f1-score   support
+
+      TIMELY       0.81      0.56      0.66     24442
+        LATE       0.39      0.69      0.50     10000
+
+    accuracy                           0.59     34442
+   macro avg       0.60      0.62      0.58     34442
+weighted avg       0.69      0.59      0.61     34442
+
+
+============================================================
+SAVING LSTM RESULTS
+============================================================
+Predictions saved: C:\Users\Sunil\Desktop\ProcrastinationSense\outputs\predictions\lstm_predictions.csv
+Metrics saved: C:\Users\Sunil\Desktop\ProcrastinationSense\outputs\reports\lstm_metrics.json
+
+ALL MODEL COMPARISON
+              Model  Accuracy  Balanced Accuracy  Precision Late  Recall Late  F1 Late  ROC AUC   PR AUC
+      Random Forest  0.584258           0.616413        0.381222       0.6931 0.491892 0.659248 0.416911
+               LSTM  0.593432           0.620957        0.387144       0.6866 0.495114 0.661714 0.416470
+Logistic Regression  0.552349           0.584596        0.354730       0.6615 0.461812 0.612332 0.370725
+Combined comparison saved.
+
+============================================================
+LSTM TRAINING SUMMARY
+============================================================
+Best epoch: 8
+Best validation PR-AUC: 0.4423
+Final test PR-AUC: 0.4165
+Model checkpoint: C:\Users\Sunil\Desktop\ProcrastinationSense\models\deep_learning\lstm_best.pt

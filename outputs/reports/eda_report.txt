@@ -1,0 +1,110 @@
+
+=======================================================
+1. DATA QUALITY ANALYSIS
+=======================================================
+
+Dataset: assessments
+Rows: 206
+Columns: 6
+Total missing values: 11
+Duplicate rows: 0
+  date: 11 missing
+
+Dataset: courses
+Rows: 22
+Columns: 3
+Total missing values: 0
+Duplicate rows: 0
+
+Dataset: studentAssessment
+Rows: 173,912
+Columns: 5
+Total missing values: 173
+Duplicate rows: 0
+  score: 173 missing
+
+Dataset: studentInfo
+Rows: 32,593
+Columns: 12
+Total missing values: 1,111
+Duplicate rows: 0
+  imd_band: 1,111 missing
+
+Dataset: studentRegistration
+Rows: 32,593
+Columns: 5
+Total missing values: 22,566
+Duplicate rows: 0
+  date_registration: 45 missing
+  date_unregistration: 22,521 missing
+
+Dataset: vle
+Rows: 6,364
+Columns: 6
+Total missing values: 10,486
+Duplicate rows: 0
+  week_from: 5,243 missing
+  week_to: 5,243 missing
+
+=======================================================
+2. STUDENT OUTCOME ANALYSIS
+=======================================================
+
+Final Result Distribution:
+Pass: 12,361
+Withdrawn: 10,156
+Fail: 7,052
+Distinction: 3,024
+Graph saved: student_outcomes.png
+
+=======================================================
+3. ASSESSMENT ANALYSIS
+=======================================================
+
+Assessment Types:
+TMA: 106
+CMA: 76
+Exam: 24
+Graph saved: assessment_types.png
+Graph saved: assessment_deadlines.png
+
+=======================================================
+4. STUDENT ASSESSMENT SCORE ANALYSIS
+=======================================================
+Valid scores: 173,739
+Missing scores: 173
+Average score: 75.80
+Median score: 80.00
+Graph saved: assessment_score_distribution.png
+
+=======================================================
+5. STUDENT REGISTRATION ANALYSIS
+=======================================================
+Students without recorded unregistration: 22,521
+Students with recorded unregistration: 10,072
+Graph saved: registration_distribution.png
+
+=======================================================
+6. VLE RESOURCE ANALYSIS
+=======================================================
+
+Top VLE Activity Types:
+resource: 2,660
+subpage: 1,055
+oucontent: 996
+url: 886
+forumng: 194
+quiz: 127
+page: 102
+oucollaborate: 82
+questionnaire: 61
+ouwiki: 49
+Graph saved: vle_activity_types.png
+
+=======================================================
+7. STUDENT VLE INTERACTION ANALYSIS
+=======================================================
+
+Total VLE records: 10,655,280
+Total student clicks: 39,605,099
+Graph saved: daily_vle_interactions.png

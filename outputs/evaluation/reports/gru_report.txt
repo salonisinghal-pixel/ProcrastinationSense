@@ -1,0 +1,23 @@
+MODEL: GRU
+
+              precision    recall  f1-score   support
+
+      TIMELY       0.83      0.51      0.63     24442
+        LATE       0.38      0.74      0.50     10000
+
+    accuracy                           0.58     34442
+   macro avg       0.60      0.62      0.57     34442
+weighted avg       0.70      0.58      0.59     34442
+
+
+METRICS
+{
+    "Model": "GRU",
+    "Accuracy": 0.5772312873816852,
+    "Balanced Accuracy": 0.624639215285165,
+    "Precision Late": 0.3819311415997929,
+    "Recall Late": 0.7377,
+    "F1 Late": 0.5032918301210985,
+    "ROC AUC": 0.6648368893707552,
+    "PR AUC": 0.4198872534162547
+}

@@ -1,0 +1,133 @@
+Random seed: 42
+Device: CPU
+
+============================================================
+LOADING SEQUENCE DATA
+============================================================
+[FOUND] student_sequences.npz
+[FOUND] sequence_metadata.csv
+[FOUND] ml_split_indices.npz
+X shape: (171047, 30, 1)
+y shape: (171047,)
+Metadata records: 171,047
+Dataset validation: PASSED
+
+============================================================
+CREATING STUDENT-BASED VALIDATION SPLIT
+============================================================
+Training records: 115,725
+Validation records: 20,880
+Testing records: 34,442
+Student leakage validation: PASSED
+
+============================================================
+SCALING INPUT DATA
+============================================================
+Scaler fitted using training data only.
+Training shape: (115725, 30, 1)
+Validation shape: (20880, 30, 1)
+Testing shape: (34442, 30, 1)
+Training batches: 227
+Validation batches: 41
+
+============================================================
+INITIALIZING TRANSFORMER MODEL
+============================================================
+TransformerClassifier(
+  (input_projection): Linear(in_features=1, out_features=32, bias=True)
+  (positional_encoding): PositionalEncoding(
+    (dropout): Dropout(p=0.2, inplace=False)
+  )
+  (transformer): TransformerEncoder(
+    (layers): ModuleList(
+      (0-1): 2 x TransformerEncoderLayer(
+        (self_attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=32, out_features=32, bias=True)
+        )
+        (linear1): Linear(in_features=32, out_features=64, bias=True)
+        (dropout): Dropout(p=0.2, inplace=False)
+        (linear2): Linear(in_features=64, out_features=32, bias=True)
+        (norm1): LayerNorm((32,), eps=1e-05, elementwise_affine=True, bias=True)
+        (norm2): LayerNorm((32,), eps=1e-05, elementwise_affine=True, bias=True)
+        (dropout1): Dropout(p=0.2, inplace=False)
+        (dropout2): Dropout(p=0.2, inplace=False)
+      )
+    )
+  )
+  (dropout): Dropout(p=0.2, inplace=False)
+  (classifier): Sequential(
+    (0): Linear(in_features=32, out_features=16, bias=True)
+    (1): ReLU()
+    (2): Dropout(p=0.2, inplace=False)
+    (3): Linear(in_features=16, out_features=1, bias=True)
+  )
+)
+Trainable parameters: 17,697
+
+============================================================
+STARTING TRANSFORMER TRAINING
+============================================================
+Timely records: 82,537
+Late records: 33,188
+Epoch 01/30 | Train Loss: 0.9494 | Val Loss: 0.9305 | Val PR-AUC: 0.4108 | LR: 0.000500
+Best Transformer checkpoint saved.
+Epoch 02/30 | Train Loss: 0.9354 | Val Loss: 0.9203 | Val PR-AUC: 0.4415 | LR: 0.000500
+Best Transformer checkpoint saved.
+Epoch 03/30 | Train Loss: 0.9303 | Val Loss: 0.9168 | Val PR-AUC: 0.4424 | LR: 0.000500
+Best Transformer checkpoint saved.
+Epoch 04/30 | Train Loss: 0.9280 | Val Loss: 0.9168 | Val PR-AUC: 0.4401 | LR: 0.000500
+Epoch 05/30 | Train Loss: 0.9258 | Val Loss: 0.9146 | Val PR-AUC: 0.4416 | LR: 0.000500
+Epoch 06/30 | Train Loss: 0.9254 | Val Loss: 0.9156 | Val PR-AUC: 0.4388 | LR: 0.000250
+Epoch 07/30 | Train Loss: 0.9244 | Val Loss: 0.9170 | Val PR-AUC: 0.4419 | LR: 0.000250
+Epoch 08/30 | Train Loss: 0.9242 | Val Loss: 0.9180 | Val PR-AUC: 0.4411 | LR: 0.000250
+Early stopping triggered.
+Best epoch: 3
+Best validation PR-AUC: 0.4424
+
+============================================================
+FINAL TRANSFORMER TEST EVALUATION
+============================================================
+Accuracy: 0.5613
+Balanced Accuracy: 0.6214
+Precision Late: 0.3748
+Recall Late: 0.7647
+F1 Late: 0.5030
+ROC AUC: 0.6631
+PR AUC: 0.4161
+
+CONFUSION MATRIX
+[[11684 12758]
+ [ 2353  7647]]
+
+CLASSIFICATION REPORT
+              precision    recall  f1-score   support
+
+      TIMELY       0.83      0.48      0.61     24442
+        LATE       0.37      0.76      0.50     10000
+
+    accuracy                           0.56     34442
+   macro avg       0.60      0.62      0.56     34442
+weighted avg       0.70      0.56      0.58     34442
+
+
+============================================================
+SAVING TRANSFORMER RESULTS
+============================================================
+
+UPDATED MODEL COMPARISON
+              Model  Accuracy  Balanced Accuracy  Precision Late  Recall Late  F1 Late  ROC AUC   PR AUC
+                GRU  0.577231           0.624639        0.381931       0.7377 0.503292 0.664837 0.419887
+      Random Forest  0.584258           0.616413        0.381222       0.6931 0.491892 0.659248 0.416911
+               LSTM  0.593432           0.620957        0.387144       0.6866 0.495114 0.661714 0.416470
+        Transformer  0.561262           0.621365        0.374761       0.7647 0.503009 0.663121 0.416119
+Logistic Regression  0.552349           0.584596        0.354730       0.6615 0.461812 0.612332 0.370725
+Predictions saved: C:\Users\Sunil\Desktop\ProcrastinationSense\outputs\predictions\transformer_predictions.csv
+Metrics saved: C:\Users\Sunil\Desktop\ProcrastinationSense\outputs\reports\transformer_metrics.json
+
+============================================================
+TRANSFORMER TRAINING SUMMARY
+============================================================
+Best epoch: 3
+Best validation PR-AUC: 0.4424
+Final test PR-AUC: 0.4161
+Model saved: C:\Users\Sunil\Desktop\ProcrastinationSense\models\deep_learning\transformer_best.pt

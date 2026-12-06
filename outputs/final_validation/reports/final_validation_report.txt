@@ -1,0 +1,52 @@
+=================================================================
+PROCRASTINATIONSENSE
+PHASE 12 - FINAL MODEL VALIDATION REPORT
+=================================================================
+
+1. SELECTED MODEL
+Model: GRU
+Selection Metric: Validation F1 Late
+Threshold: 0.4772321880
+
+2. EVALUATION METHODOLOGY
+Thresholds optimized using validation data only. Test results are post-hoc because the test set was evaluated in earlier project phases.
+
+3. FINAL POST-HOC TEST METRICS
+Model: GRU
+Threshold: 0.477232
+Total Samples: 34442
+Accuracy: 0.557836
+Balanced Accuracy: 0.622910
+Precision Late: 0.374248
+Recall Late: 0.778100
+F1 Late: 0.505407
+ROC AUC: 0.664837
+PR AUC: 0.419887
+
+4. CONFUSION MATRIX
+True Negatives: 11432
+False Positives: 13010
+False Negatives: 2219
+True Positives: 7781
+
+5. GENERATED GRAPHS
+final_confusion_matrix.png
+final_roc_curve.png
+final_precision_recall_curve.png
+final_probability_distribution.png
+
+6. VALIDATION STATUS
+Input validation: PASSED
+Probability validation: PASSED
+Target validation: PASSED
+Prediction generation: COMPLETED
+Evaluation metrics: COMPLETED
+Graph generation: COMPLETED
+
+IMPORTANT:
+These are post-hoc test results, not results from
+a previously untouched test set.
+
+=================================================================
+PHASE 12 COMPLETED SUCCESSFULLY
+=================================================================
